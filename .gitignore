@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+!.env.example
+*.sqlite3
+venv/
+.poetry/
+.idea/
+.vscode/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
